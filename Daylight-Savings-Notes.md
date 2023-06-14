@@ -1,5 +1,5 @@
 ## Overview
-The time accounting app requires savings a record per hour during machine operation and an enormous amount of complexity arises due to Daylight Savings.  JLab is located in timezone 'America/New_York', which means once a year there are two hours that have the same wall clock hour reading.  For example 1 AM November 4th 2018 is an ambiguous date in our timezone because there are two such hours.  The minimum information to disambiguate is to apply either an EST or an EDT qualifier.
+The time accounting app requires saving a record per hour during machine operation and an enormous amount of complexity arises due to [Daylight Savings](https://en.wikipedia.org/wiki/Daylight_saving_time).  JLab is located in timezone 'America/New_York', which means once a year there are two hours that have the same wall clock hour reading.  For example 1 AM November 4th 2018 is an ambiguous date in our timezone because there are two such hours.  The minimum information to disambiguate is to apply either an EST or an EDT qualifier.
 
 
 
