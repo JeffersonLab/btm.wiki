@@ -15,7 +15,9 @@ There are four common ways to store time such that ambiguous hours are avoided:
 Number 4 is a middle ground.  It allows passing a time in familiar local time (with TZD qualifier) and instruct Oracle to store it.  Example:
 ```
 alter session set time_zone = 'America/New_York';
-INSERT INTO BTM_OWNER.CC_ACC_HOUR(CC_ACC_HOUR_ID, DAY_AND_HOUR, UP_SECONDS, SAD_SECONDS, DOWN_SECONDS, STUDIES_SECONDS, ACC_SECONDS, RESTORE_SECONDS) VALUES (1, to_timestamp_tz('2014-09-16 07 EDT','YYYY-MM-DD HH24 TZD'), 0, 3600, 0, 0, 0, 0);
+
+INSERT INTO BTM_OWNER.CC_ACC_HOUR(CC_ACC_HOUR_ID, DAY_AND_HOUR, UP_SECONDS, SAD_SECONDS, DOWN_SECONDS, STUDIES_SECONDS, ACC_SECONDS, RESTORE_SECONDS) VALUES (17760, to_timestamp_tz('2018-11-04 01 EDT','YYYY-MM-DD HH24 TZD'), 3600, 0, 0, 0, 0, 0);
+INSERT INTO BTM_OWNER.CC_ACC_HOUR(CC_ACC_HOUR_ID, DAY_AND_HOUR, UP_SECONDS, SAD_SECONDS, DOWN_SECONDS, STUDIES_SECONDS, ACC_SECONDS, RESTORE_SECONDS) VALUES (17761, to_timestamp_tz('2018-11-04 01 EST','YYYY-MM-DD HH24 TZD'), 3600, 0, 0, 0, 0, 0);
 ```
 
 There are many places that affect time:
