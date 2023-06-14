@@ -8,7 +8,7 @@ Under the hood the time is stored in Oracle in a binary form such that DATE is s
 
 There are four common ways to store time such that ambiguous hours are avoided:
 1. Using a NUMBER datatype and treat it like an EPOCH as UNIX timestamps do.
-2. Use a DATE (or TIMESTAMP if millis needed) and store as UTC, such that applications are responsible for converting to/from UTC.
+2. Use a DATE (or TIMESTAMP if millis needed) and store as UTC, such that applications are responsible for converting to/from UTC.  All Timezones are offsets from UTC and UTC has no Daylight Savings.
 3. Use a TIMESTAMP with TIMEZONE datatype
 4. Use a TIMESTAMP with LOCAL TIMEZONE datatype
 
