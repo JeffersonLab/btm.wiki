@@ -1,6 +1,24 @@
 ## Overview
-The time accounting app requires saving one or more records per hour during machine operation and an enormous amount of complexity arises due to [Daylight Savings](https://en.wikipedia.org/wiki/Daylight_saving_time).  JLab is located in timezone 'America/New_York', which means once a year there are two hours that have the same wall clock hour reading.  For example 1 AM November 4th 2018 is an ambiguous date in our timezone because there are two such hours.  The minimum information to disambiguate is to apply either an EST or an EDT qualifier.
+The time accounting app requires saving one or more records per hour during machine operation and an enormous amount of complexity arises due to [Daylight Savings](https://en.wikipedia.org/wiki/Daylight_saving_time).  JLab is located in timezone `America/New_York`, which means once a year there are two hours that have the same wall clock hour reading.  For example 1 AM November 4th 2018 is an ambiguous date in our timezone because there are two such hours.  The minimum information to disambiguate is to apply either an EST or an EDT qualifier.
 
+## How BTM works
+We use an Oracle TIMESTAMP WITH LOCAL TIMEZONE datatype to store records keyed by an hour, day, month, and year.  For records keyed by shift start hour we can just use DATE or TIMESTAMP since none of the JLab shifts start on an ambiguous hour.  
+
+Under the hood the time is stored in Oracle in a binary form such that DATE is smallest time type because of no milliseconds and TIMESTAMP with Local Timezone is equal to TIMESTAMP size-wise, it just has different interface/behavior and assumes the Database Timezone.   TIMESTAMP WITH TIMEZONE is biggest type as it actually stores a timezone.  
+
+There are four common ways to store time such that ambiguous hours are avoided:
+1. Using a NUMBER datatype and treat it like an EPOCH as UNIX timestamps do.
+2. Use a DATE (or TIMESTAMP if millis needed) and store as UTC, such that applications are responsible for converting to/from UTC.
+3. Use a TIMESTAMP with TIMEZONE datatype
+4. Use a TIMESTAMP with LOCAL TIMEZONE datatype
+
+There are many places that affect time:
+- Database Timezone
+- Database Session Timezone
+- Database OS Timezone
+- Client OS Timezone
+- Explicit Timezone specifiers in SQL statements
+- Explicit Timezone specifiers in application code (Java Date/Calendar, java.sql.Date/Timestamp, JPA/Hibernate APIs)
 
 
 ## See Also
