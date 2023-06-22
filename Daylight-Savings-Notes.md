@@ -28,7 +28,7 @@ There are many places that affect time:
 - Explicit Timezone specifiers in SQL statements
 - Explicit Timezone specifiers in application code (Java Date/Calendar, java.sql.Date/Timestamp, JPA/Hibernate APIs)
 
-A Java Date object stores time as an EPOCH like a UNIX timestamp, but does not expose an API to deal with daylight savings.   Converting to/from a Java Calendar object allows daylight savings manipulations.  The interface to JPA/Hibernate is a complication, which can be avoided with native SQL statements and inserting records using timestamp with timezone string literals.  
+A Java Date object stores time as an EPOCH like a UNIX timestamp, but does not expose an API to deal with daylight savings.   Converting to/from a Java Calendar object allows daylight savings manipulations.  The java.time package has a better API, but came out much later after this app was developed.  The interface to JPA/Hibernate is a complication, which can be avoided with native SQL statements and inserting records using timestamp with timezone string literals.  
 
 If you do try to use JPA/Hibernate you're in for a ride (even a decade later).  A few points:
 - Latest JPA (now Jakarta Persistence) still doesn't support timezones.  Read the [v3.1 spec](https://jakarta.ee/specifications/persistence/3.1/jakarta-persistence-spec-3.1.pdf). 
