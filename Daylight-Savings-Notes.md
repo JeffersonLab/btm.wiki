@@ -7,7 +7,7 @@ We use an Oracle TIMESTAMP WITH LOCAL TIMEZONE datatype to store records keyed b
 Under the hood the time is stored in Oracle in a binary form such that DATE is smallest time type because of no milliseconds and TIMESTAMP with Local Timezone is equal to TIMESTAMP size-wise, it just has different interface/behavior and assumes the Database Timezone.   TIMESTAMP WITH TIMEZONE is biggest type as it actually stores a timezone.  
 
 There are four common ways to store time such that ambiguous hours are avoided:
-1. Using a NUMBER datatype and treat it like an EPOCH as UNIX timestamps do.
+1. Using a NUMBER datatype and treat it like an EPOCH in UTC as UNIX timestamps do.  Apps would be responsible for translation to local time.
 2. Use a DATE (or TIMESTAMP if millis needed) and store as UTC, such that applications are responsible for converting to/from UTC.  All Timezones are offsets from UTC and UTC has no Daylight Savings.
 3. Use a TIMESTAMP with TIMEZONE datatype
 4. Use a TIMESTAMP with LOCAL TIMEZONE datatype
