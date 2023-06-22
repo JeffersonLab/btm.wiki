@@ -33,7 +33,7 @@ A Java Date object stores time as an EPOCH like a UNIX timestamp, but does not e
 If you do try to use JPA/Hibernate you're in for a ride (even a decade later).  A few points:
 - Latest JPA 3 still doesn't support timezones.  Read the [v3.0 spec](https://jakarta.ee/specifications/persistence/3.0/jakarta-persistence-spec-3.0.pdf).
 - JDBC supports Calendar object on update/insert/select, but it isn't honored in JPA in that it's treated like a Date object and the timezone info is ignored and the JVM timezone is used instead.
-- With Hibernate there are [work-arounds](https://thorben-janssen.com/hibernate-jpa-date-and-time/#Working_with_ZonedDateTime), and [more work-arounds on the way](https://thorben-janssen.com/hibernate-6-offsetdatetime-and-zoneddatetime/), but historically the only reliable way to use JPA and honor daylight savings was to not use JPA Temporal types (i.e. use a NUMBER representing an EPOCH instead), else use NATIVE inserts using format strings (sorta defeats the purpose of JPA at that point, I know).
+- With Hibernate there are recent [work-arounds](https://thorben-janssen.com/hibernate-jpa-date-and-time/#Working_with_ZonedDateTime), and [more work-arounds on the way](https://thorben-janssen.com/hibernate-6-offsetdatetime-and-zoneddatetime/), but historically the only reliable way to use JPA and honor daylight savings was to not use JPA Temporal types (i.e. use a NUMBER representing an EPOCH instead), else use NATIVE inserts using format strings (sorta defeats the purpose of JPA at that point, I know).
 
 ## See Also
   - https://github.com/JeffersonLab/wave/wiki/Timezone-Notes
