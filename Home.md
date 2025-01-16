@@ -1,1 +1,1 @@
-See the page navigation bar for topics list
+See the Pages navigation bar for topics list
