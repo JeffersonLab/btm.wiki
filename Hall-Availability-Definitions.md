@@ -25,7 +25,7 @@ The equipment is unable to meet program requirements because of an unplanned eve
 
 *Note*: The sum of time awarded to ER, PCC, and UED must equal the elapsed time of the period being measured. For an eight-hour shift, they must add up to eight hours.
 
-## METRICS DEFINITIONS 
+# METRICS DEFINITIONS 
 
 T = Total time in the shift planned for physics activities (often 8 hours) 
 
