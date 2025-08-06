@@ -31,12 +31,12 @@ T = Total time in the shift planned for physics activities (often 8 hours)
 
 By definition; 
 
-T = ABU + BANU + BNA
+$`T = ABU + BANU + BNA`$
 
-T - ER + PCC + UED 
+$`T - ER + PCC + UED`$ 
 
-The Accelerator Availability =  (ABU + BANU) / (ABU + BANU + BNA) = (ABU + BANU) / T
+The Accelerator Availability =  $`\frac{ABU + BANU}{ABU + BANU + BNA} = \frac{ABU + BANU}{T}`$
 
-The Experiment Availability = (ER + PCC) / (ER + PCC + UED) = (ER + PCC) / T
+The Experiment Availability = $`\frac{ER + PCC}{ER + PCC + UED} = \frac{ER + PCC}{T}`$
 
-The Simultaneous Availability = ABU / T
+The Simultaneous Availability = $`\frac{ABU}{T}`$
