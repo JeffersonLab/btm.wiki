@@ -13,66 +13,30 @@ The accelerator is unable to meet program requirements as scheduled, which in mo
 
 # Experiment Use Metrics 
 
-Experiment Ready (ER) 
+## Experiment Ready (ER) 
+The experimental equipment is meeting program requirements or is considered capable of meeting program requirements if the Accelerator is in BNA state.
+"Experimental equipment" includes the target, detectors, magnets, diagnostics, data acquisition systems, and all other equipment essential to fulfilling program requirements that is the responsibility of the hall experiment collaboration. 
 
-The experimental equipment is meeting program requiremeng or. is considered 
+## Planned Configuration Change (PCC) 
+The Hall is making planned change to the software or hardware configuration and this activity interrupts data taking or other activities in progress. Some PCCs require a Hall access. Examples of PCCs include: moving a spectrometer, changing or refilling a target, tuning or cycling magnets, and a planned change of detector gas. 
 
-capable of meeting program requirements if the Acceleracor is in BNA status 
+## Unplanned Experiment Down (UED) 
+The equipment is unable to meet program requirements because of an unplanned event such as a software or hardware failure.  Time spent investigating, troubleshooting, and repairing is assigned to this category. 
 
-"Experimental equipment" includes the target, detectors, magnets, diagnostics, data 
+*Note*: The sum of time awarded to ER, PCC, and UED must equal the elapsed time of the period being measured. For an eight-hour shift, they must add up to eight hours.
 
-acquisition systems, and all other equipment essential to fulfilling program 
+## METRICS DEFINITIONS 
 
-requirements that is thc responsibility of the hall experiment collaboration. 
-
-Planned Configuration Chqngp (.PCC) 
-
-The Hall is moking a planned change to the software or hardware configuration. and 
-
-Ehis activity interrupts data taking or other activities in progress. Some PCCs require 
-
-a Hall access. Examples of PCCs include: moving a spectrometer, changing or 
-
-refilling a target, tuning or cycling magnets, and a planned change of detector gas. 
-
-Unplanned Experiment Down (UED) 
-
-The cquiptnent is unable to meet program tvqvivenments becauy•e or an 
-
-such as a software or hardware filliure, Tune spent Investiganng, 
-
-NOPE: •rhe .su•n of (he linu-•s awarded LO ER, PCC, and UED must equal the elapsed titne 01 
-
-(he period being Ineasuted. For an eight-hour shift. they Illust add up to eight hours 
-
-METRICS DEFINITIONS 
-
-= tilne in the shift planned Ibr physics activities (inost often 8 hours) 
+T = Total time in the shift planned for physics activities (often 8 hours) 
 
 By definition; 
 
-T = ABU + BANU + BNA + ACC 
+T = ABU + BANU + BNA
 
-T - ER + pcc + UED 
+T - ER + PCC + UED 
 
-The Accelerator Availability = 
+The Accelerator Availability =  (ABU + BANU) / (ABU + BANU + BNA) = (ABU + BANU) / T
 
-ABU + BANU 
+The Experiment Availability = (ER + PCC) / (ER + PCC + UED) = (ER + PCC) / T
 
-ABU + BANU + BNA 
-
-ER + PCC 
-
-The Experiment Availability = 
-
-ER + pcc + UED 
-
-The Simultaneous Availability = 
-
-ABU 
-
-T - ACC 
-
-T • ACC 
-
-+ pcc 
+The Simultaneous Availability = ABU / T
