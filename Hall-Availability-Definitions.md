@@ -40,3 +40,8 @@ The Accelerator Availability =  $`\frac{ABU + BANU}{ABU + BANU + BNA} = \frac{AB
 The Experiment Availability = $`\frac{ER + PCC}{ER + PCC + UED} = \frac{ER + PCC}{T}`$
 
 The Simultaneous Availability = $`\frac{ABU}{T}`$
+
+# Old Doc:
+[definitions.pdf](https://github.com/user-attachments/files/21988943/definitions.pdf)
+
+
