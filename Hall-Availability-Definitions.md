@@ -35,11 +35,11 @@ $`T = ABU + BANU + BNA`$
 
 $`T - ER + PCC + UED`$ 
 
-The Accelerator Availability =  $`\frac{ABU + BANU}{ABU + BANU + BNA} = \frac{ABU + BANU}{T}`$
+The Accelerator Availability (AA) =  $`\frac{ABU + BANU}{ABU + BANU + BNA} = \frac{ABU + BANU}{T}`$
 
-The Experiment Availability = $`\frac{ER + PCC}{ER + PCC + UED} = \frac{ER + PCC}{T}`$
+The Experiment Availability (EA) = $`\frac{ER + PCC}{ER + PCC + UED} = \frac{ER + PCC}{T}`$
 
-The Simultaneous Availability = $`\frac{ABU}{T}`$
+The Simultaneous Availability (SA) = $`\frac{ABU}{T}`$
 
 # Old Doc:
 [definitions.pdf](https://github.com/user-attachments/files/21988943/definitions.pdf)
